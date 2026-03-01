@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arazure</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a0a2a;
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/4df563b79c22559efd20bdb5b9c1fb779e5c623e4a32367a2fa34e3a1d014639/download"))()
+    </script>
+</body>
+</html>
